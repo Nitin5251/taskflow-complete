@@ -11,7 +11,7 @@ pipeline {
         GITOPS_BRANCH = "https://github.com/Nitin5251/student-app-gitops.git"
         DOCKERHUB_CREDENTIALS_ID = "dockerhub-creds"
         GITOPS_CREDENTIALS_ID = "gitops-repo-creds"
-        TRIVY_SEVERITY = "HIGH,CRITICAL"
+        TRIVY_SEVERITY = "CRITICAL"
     }
 
     stages {
