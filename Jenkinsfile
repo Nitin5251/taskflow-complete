@@ -5,7 +5,7 @@ pipeline {
 
     environment {
         // Students: change these values for your own two repositories and Docker Hub account.
-        DOCKERHUB_USERNAME = "Nitin5251"
+        DOCKERHUB_USERNAME = "nitinpradeepnitin"
         IMAGE_NAME = "taskflow"
         GITOPS_REPO_URL = ""
         GITOPS_BRANCH = "https://github.com/Nitin5251/student-app-gitops.git"
